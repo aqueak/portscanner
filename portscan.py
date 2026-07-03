@@ -2,7 +2,7 @@
 """
 Created on Tue Jan  2 00:57:47 2024
 
-@author: FURKAN
+@author: Aqueak
 """
 
 import threading
